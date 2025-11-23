@@ -1,9 +1,3 @@
-//
-//  ChatView.swift
-//  ChatAppSwiftUI
-//
-//  Created by omar thamri on 17/3/2024.
-//
 
 import SwiftUI
 import Kingfisher

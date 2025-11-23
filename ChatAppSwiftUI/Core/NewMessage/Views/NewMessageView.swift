@@ -1,9 +1,4 @@
-//
-//  NewMessageView.swift
-//  ChatAppSwiftUI
-//
-//  Created by omar thamri on 15/3/2024.
-//
+
 
 import SwiftUI
 import Kingfisher

@@ -1,9 +1,4 @@
-//
-//  ProfileViewModel.swift
-//  ChatAppSwiftUI
-//
-//  Created by omar thamri on 5/4/2024.
-//
+
 
 import Foundation
 import Combine

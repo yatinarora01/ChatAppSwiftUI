@@ -1,9 +1,3 @@
-//
-//  InboxRowView.swift
-//  ChatAppSwiftUI
-//
-//  Created by omar thamri on 11/3/2024.
-//
 
 import SwiftUI
 import Kingfisher

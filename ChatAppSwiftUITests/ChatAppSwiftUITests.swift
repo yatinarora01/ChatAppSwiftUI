@@ -1,9 +1,3 @@
-//
-//  ChatAppSwiftUITests.swift
-//  ChatAppSwiftUITests
-//
-//  Created by omar thamri on 2/3/2024.
-//
 
 import XCTest
 @testable import WhatsAppClone

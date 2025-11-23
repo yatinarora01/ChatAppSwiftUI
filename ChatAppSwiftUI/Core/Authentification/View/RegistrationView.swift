@@ -1,9 +1,3 @@
-//
-//  RegistrationView.swift
-//  ChatAppSwiftUI
-//
-//  Created by omar thamri on 7/3/2024.
-//
 
 import SwiftUI
 

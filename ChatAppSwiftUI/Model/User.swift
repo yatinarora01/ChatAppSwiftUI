@@ -27,6 +27,6 @@ struct User: Codable,Identifiable,Hashable {
 
 extension User {
     
-    static let MOCK_USER = User(fullName: "Elizabeth Olsen", email: "elizabeth.olsen@gmail.com",phoneNumber: "+1111111", profileImageUrl: "elizabeth")
+    static let MOCK_USER = User(fullName: "Elizabeth Olsen", email: "elizabeth.olsen@gmail.com", phoneNumber: "+1111111" , profileImageUrl: "elizabeth")
     
 }

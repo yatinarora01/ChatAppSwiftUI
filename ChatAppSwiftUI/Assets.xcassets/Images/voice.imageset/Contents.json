@@ -6,10 +6,12 @@
       "scale" : "1x"
     },
     {
+      "filename" : "voice 1.png",
       "idiom" : "universal",
       "scale" : "2x"
     },
     {
+      "filename" : "voice 2.png",
       "idiom" : "universal",
       "scale" : "3x"
     }

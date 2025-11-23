@@ -1,9 +1,4 @@
-//
-//  Message.swift
-//  ChatAppSwiftUI
-//
-//  Created by omar thamri on 20/3/2024.
-//
+
 
 import Foundation
 import Firebase

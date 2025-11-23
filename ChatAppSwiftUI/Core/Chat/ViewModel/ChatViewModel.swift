@@ -1,9 +1,3 @@
-//
-//  ChatViewModel.swift
-//  ChatAppSwiftUI
-//
-//  Created by omar thamri on 20/3/2024.
-//
 
 import Foundation
 import SwiftUI
@@ -16,10 +10,10 @@ class ChatViewModel: ObservableObject {
     @Published var isRecording = false
     @Published var recordingURL: URL?
     @Published var messageText = ""
-    //@Published var messages = [Message]()
+    @Published var messages = [Message]()
     @Published var messageGroups = [MessageGroup]()
     @Published var count = 0
-    @Published var isEmoji: Bool = false
+    @Published var isEmoji: Bool = true
     private var cancellables = Set<AnyCancellable>()
     let service: ChatService
     @Published var selectedImage: PhotosPickerItem? {

@@ -1,9 +1,3 @@
-//
-//  CircularProfileImageView.swift
-//  ChatAppSwiftUI
-//
-//  Created by omar thamri on 16/3/2024.
-//
 
 import SwiftUI
 

@@ -1,9 +1,3 @@
-//
-//  SettingsView.swift
-//  ChatAppSwiftUI
-//
-//  Created by omar thamri on 25/3/2024.
-//
 
 import SwiftUI
 import PhotosUI

@@ -1,9 +1,4 @@
-//
-//  InboxView.swift
-//  ChatAppSwiftUI
-//
-//  Created by omar thamri on 7/3/2024.
-//
+
 
 import SwiftUI
 
@@ -65,14 +60,17 @@ struct InboxView: View {
                 .toolbar(.visible, for: .tabBar)
                 .toolbar{
                     ToolbarItem(placement: .topBarLeading) {
-                        Text("WhatsApp")
-                            .font(.title3)
-                            .fontWeight(.semibold)
-                            .foregroundStyle(.white)
+                        Image("logo")
+                            .resizable()
+                            .scaledToFit()
+                            .frame(width: 50, height: 50)
+                            .padding()//                            .font(.title3)
+//                            .fontWeight(.semibold)
+//                            .foregroundStyle(.white)
                             .navigationBarColor(Color(.darkGray))
                     }
                     ToolbarItem(placement: .topBarTrailing) {
-                            HStack(spacing: 24) {
+                            HStack(spacing: 28) {
                               Image(systemName: "camera")
                               Image(systemName: "magnifyingglass")
                                 
